@@ -1,6 +1,6 @@
 # Sistema Punto de Venta - Tienda de Refrigeración
 
-Proyecto de la asignatura **Programación II** (UNEV) — Tarea No. 4 (Release 2.0).
+Proyecto de la asignatura **Programación II** (UNEV) (Reléase 3.0).
 
 ## Descripción
 
